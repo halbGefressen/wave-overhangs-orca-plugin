@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orca-wave-overhangs"
+version = "0.1.0"
+description = "Support-free wave overhang toolpath generator for OrcaSlicer 2.5+ (ported from OrcaSlicer-WaveOverhangs)."
+readme = "README.md"
+license = "AGPL-3.0-or-later"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Orca Wave Overhangs Plugin Contributors" },
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=1.26",
+    "shapely>=2.0",
+]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
