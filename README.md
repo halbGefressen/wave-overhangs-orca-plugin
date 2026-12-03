@@ -1,3 +1,6 @@
+# Disclaimer
+this paragraph is the only human part in this repository. i literally just fed the clanker a youtube video and said "give plugin pls". i tried a few test prints, they seem to work fine. use with caution and have fun
+
 # OrcaSlicer Wave Overhangs Plugin
 
 A native **OrcaSlicer 2.5+** Python slicing-pipeline plugin that implements support-free **Wave Overhangs** without requiring a separate C++ fork of OrcaSlicer.
